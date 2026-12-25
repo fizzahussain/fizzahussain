@@ -12,7 +12,7 @@
 
 <a href="https://git.io/typing-svg">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=800&color=7C3AED&center=true&vCenter=true&width=950&lines=Researching+when+LLM+forgetting+is+actually+forgetting;Building+document+intelligence+from+OCR+to+vector+retrieval;Turning+large+datasets+into+questions%2C+evidence%2C+and+decisions;Working+from+AI+systems+down+to+C%2B%2B%2C+IPC%2C+and+x86"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=800&color=7C3AED&center=true&vCenter=true&width=950&lines=Researching+when+LLM+forgetting+is+actually+forgetting;Building+hybrid+RAG+with+reviewed+evidence+and+cited+answers;Engineering+MyDay+AI+around+calendar+sync+and+real+workflows;Moving+from+data+warehouses+and+ML+to+systems+and+x86"
     alt="Animated introduction"
   />
 </a>
@@ -122,19 +122,56 @@ The project handles unit conversion, cleaning, normalization, model training, lo
 
 ---
 
+# 🚧 Newer Work & Active Builds
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 🗓️ MyDay AI
+**A personal scheduling workspace for work, university, tutoring, interviews, and life**
+
+An active product build using **Next.js, Neon PostgreSQL, Clerk, and Google Calendar OAuth**. The current implementation includes authenticated event CRUD, ownership filtering, overlap checks, encrypted Google tokens, two-way calendar workflows, recurring-event handling, responsive day/week/month views, and installable PWA support.
+
+`Next.js` · `Neon PostgreSQL` · `Clerk` · `Google Calendar API` · `OAuth` · `AES-256-GCM` · `PWA`
+
+**Status:** private, actively being developed
+
+</td>
+<td width="50%" valign="top">
+
+## 🏬 Retail Data Warehouse
+**Near-real-time + periodic retail analytics**
+
+A MySQL data-warehouse implementation built around **397,884 cleaned retail lines** from a 541,909-row source workbook. It combines live online ingestion with hourly periodic batches, a two-relation **MESHJOIN**, durable replay/recovery logic, audit history, deterministic verification, and **20 OLAP queries**.
+
+`Python` · `MySQL` · `MESHJOIN` · `ETL` · `OLAP` · `threads` · `audit / recovery`
+
+**Status:** private repository
+
+</td>
+</tr>
+</table>
+
+
+---
+
 # 🧩 RAG / Retrieval Engineering
 
-## 📚 GSME Parsing & Chunking
+## 📚 GSME Muse
+**Source-grounded FAQ, manufacturing-document, and schedule assistant**
 
-A retrieval-preparation pipeline focused on **evidence quality before embeddings**.
+The active development branches now go well beyond parsing and chunking. The system combines reviewed document evidence with **PostgreSQL + Qdrant**, dense semantic retrieval, **BM25**, rank fusion, **Cohere reranking**, cited answers, persistent chat/document state, exact schedule search, source-review workflows, hosted chat, and operator tooling.
 
-It normalizes DOCX, PDF, image, and schedule data into reviewable Markdown and structured evidence, with FAQ-aware chunking, OCR, document routing, typed schedule filtering, visual-evidence warnings, and explicit review gates.
+The ingestion side still treats source fidelity as a first-class problem: PDF/Office/CSV/image parsing, OCR, structural chunking, page provenance, review states, formula/chart warnings, version identity, and explicit publication gates.
 
-Importantly, the current release **does not pretend to be a full RAG application**: it intentionally stops before database, embeddings, LLM inference, or answer generation.
+Current development also includes bounded follow-up context, company-access foundations, meeting-request workflows, and Google Calendar integration work.
 
-`Python` · `FastAPI` · `PyMuPDF` · `Tesseract OCR` · `Docling (optional)` · `semantic chunking` · `structured filters`
+`Python` · `FastAPI` · `PostgreSQL` · `Qdrant` · `Cohere` · `BM25` · `hybrid retrieval` · `reranking` · `Tesseract OCR` · `Docling` · `Docker`
 
 [**Explore FAQs-RAG-GSME →**](https://github.com/fizzahussain/FAQs-RAG-GSME)
+
+<sub>Profile description reflects the active development branches as well as main; some release/deployment items are still under verification.</sub>
 
 ---
 
@@ -143,6 +180,7 @@ Importantly, the current release **does not pretend to be a full RAG application
 | Project | What I explored | Links |
 |---|---|---|
 | **LLM-Unlearning-Research** | machine unlearning, recovery attacks, evaluation, reproducibility | [Repo](https://github.com/fizzahussain/LLM-Unlearning-Research) |
+| **GSME Muse** | hybrid retrieval, reviewed evidence, Qdrant, reranking, cited answers | [Repo](https://github.com/fizzahussain/FAQs-RAG-GSME) |
 | **PUBG Player Performance** | 3.1M-row EDA, feature engineering, behavioral archetypes | [Repo](https://github.com/fizzahussain/PUBG-Player-Performance-Behavioral-Analysis) · [Demo](https://pubg-player-performance-behavioral.vercel.app/) |
 | **Islamabad House Price Prediction** | regression from scratch, gradient descent, evaluation | [Repo](https://github.com/fizzahussain/Islamabad-House-Price-Prediction) · [Demo](https://islamabad-house-price-prediction.vercel.app/) |
 | **INDEX Document Assistant** | RAG, OCR, STT, vector search, local LLMs | [Repo](https://github.com/fizzahussain/INDEX-Document-Assistant-) |
@@ -151,6 +189,8 @@ Importantly, the current release **does not pretend to be a full RAG application
 | **Revival Lab** | forensic RAG, ChromaDB, evidence-oriented retrieval | [Repo](https://github.com/fizzahussain/Revival-Lab) |
 | **MoodMeal** | AI-assisted meal planning, recommendations, analytics | [Repo](https://github.com/fizzahussain/MoodMeal) |
 | **Personal Finance** | transaction analytics, budgets, reports, multi-user backend | [Repo](https://github.com/fizzahussain/Personal-Finance-Management-System) |
+| **MyDay AI** | calendar-first scheduling product, Google OAuth/sync, recurring events, PWA | **Private / active build** |
+| **Retail Data Warehouse** | near-real-time + periodic ETL, MESHJOIN, OLAP, recovery | **Private** |
 
 > **Demo note:** deployed demos are adapted web versions created for demonstration and deployment purposes and may differ from the original project implementation. The repository README is the source for full methodology, architecture, limitations, and implementation details.
 
@@ -166,6 +206,7 @@ I use software engineering as the layer that lets me build AI and data work prop
 
 ### 🌐 Product / Backend
 
+- **MyDay AI** — private active build: Next.js + Neon + Clerk + Google Calendar sync
 - [MoodMeal](https://github.com/fizzahussain/MoodMeal)
 - [RideFlow](https://github.com/fizzahussain/RideFlow)
 - [Personal Finance](https://github.com/fizzahussain/Personal-Finance-Management-System)
@@ -200,13 +241,13 @@ I use software engineering as the layer that lets me build AI and data work prop
 # 🧰 Toolbox
 
 ### AI / ML / Data
-`Python` · `pandas` · `NumPy` · `Matplotlib` · `SciPy` · `scikit-learn` · `RAG` · `Ollama` · `OpenAI` · `Gemini` · `LangChain` · `ChromaDB` · `pgvector` · `HNSW` · `Tesseract OCR` · `faster-whisper` · `LoRA` · `Transformers` · `PEFT`
+`Python` · `pandas` · `NumPy` · `Matplotlib` · `SciPy` · `scikit-learn` · `RAG` · `Ollama` · `OpenAI` · `Gemini` · `Cohere` · `LangChain` · `ChromaDB` · `Qdrant` · `pgvector` · `HNSW` · `BM25` · `reranking` · `Tesseract OCR` · `Docling` · `faster-whisper` · `LoRA` · `Transformers` · `PEFT`
 
 ### Backend / Product
-`FastAPI` · `Node.js` · `Express` · `React` · `Gradio` · `Streamlit` · `EJS` · `REST APIs` · `SSE` · `JWT`
+`FastAPI` · `Next.js` · `Node.js` · `Express` · `React` · `Gradio` · `Streamlit` · `EJS` · `REST APIs` · `SSE` · `JWT` · `Clerk` · `Google OAuth` · `PWA`
 
 ### Data / Persistence
-`PostgreSQL` · `MySQL` · `SQLite` · `SQLAlchemy` · `Alembic` · `vector search` · `views` · `triggers` · `stored procedures`
+`PostgreSQL` · `Neon` · `MySQL` · `SQLite` · `Qdrant` · `SQLAlchemy` · `Alembic` · `vector search` · `ETL` · `MESHJOIN` · `OLAP` · `views` · `triggers` · `stored procedures`
 
 ### Systems
 `C++` · `POSIX IPC` · `pthreads` · `shared memory` · `FIFOs` · `semaphores` · `signals` · `OpenGL` · `SDL2` · `x86 Assembly` · `MASM`
@@ -249,7 +290,8 @@ My main direction is **AI / Data Science**, especially:
 - information retrieval and RAG evaluation
 - data analysis and visualization
 - recommendation systems
-- data warehousing and analytics
+- data warehousing, ETL, and analytics
+- calendar-aware intelligent products and workflow automation
 - reliable and explainable intelligent products
 
 I want to keep the engineering depth underneath that work too: backend architecture, databases, deployment, algorithms, concurrency, testing, and systems thinking.
